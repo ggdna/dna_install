@@ -15,7 +15,7 @@
       "ecosystem": null,
       "resolvedVersion": null,
       "via": null,
-      "hash": "0x3c900ab652461666"
+      "hash": "0x5e069a5f866207d6"
     }
   ],
   "claude": {
@@ -34,7 +34,7 @@
     },
     {
       "path": ".pubignore",
-      "hash": "0x340ad91b26c67100"
+      "hash": "0x46a5330d61f5b404"
     },
     {
       "path": "doc/de/guides/install-guide.md",
